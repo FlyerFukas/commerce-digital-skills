@@ -1,37 +1,53 @@
-# Commerce Digital: davranış psikolojisi skill'leri
+# Commerce Digital skills
 
-Beş davranış psikolojisi kitabını, dijital ürün kararlarında kullanılan altı Claude skill'ine çeviren kütüphane. Dönüşüm, fiyatlandırma, onboarding, bildirim, iptal akışı ya da elde tutma sorusu geldiğinde Claude'u doğru kitaba yönlendirir, desenleri ve etik sınırları birlikte uygular.
+<p align="center">
+  <img src=".github/kapak.png" alt="Product questions matched to the behavioural psychology book that answers them" width="100%">
+</p>
 
-*Six Claude skills that turn five behavioural-psychology books into product guidance: conversion, pricing, onboarding, notifications, cancellation flows and retention, with an ethics and dark-pattern check built in.*
+<p align="center"><b>Ask Claude why people do not buy, or do not come back, and get an answer grounded in five behavioural psychology books.</b></p>
 
-| Skill | Kaynak kitap | Ne için |
-|---|---|---|
-| `commerce-digital` | (yönlendirici) | Soruyu teşhis eder, doğru kitaba ya da birkaçına gönderir, ortak etik ve yasal çerçeveyi uygular |
-| `commerce-digital-hooked` | Nir Eyal, *Hooked* | Tetikleyici, eylem, değişken ödül, yatırım: alışkanlık döngüsü |
-| `commerce-digital-cialdini` | Robert Cialdini, *Influence* | Karşılıklılık, tutarlılık, sosyal kanıt, otorite, kıtlık |
-| `commerce-digital-kahneman` | Daniel Kahneman, *Thinking, Fast and Slow* | İki sistem, çapa, kayıptan kaçınma, çerçeveleme |
-| `commerce-digital-ariely` | Dan Ariely, *Predictably Irrational* | Tuzak seçenek, BEDAVA etkisi, sosyal ve piyasa normları |
-| `commerce-digital-sutherland` | Rory Sutherland, *Alchemy* | Mantıksız ama işe yarayan çözümler, algının değeri |
+<p align="center">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-PolyForm%20Noncommercial-0b2545" alt="license: PolyForm Noncommercial"></a>
+  <a href="skills/"><img src="https://img.shields.io/badge/Claude%20Code-6%20skills-D97757" alt="Claude Code: 6 skills"></a>
+  <a href="README.tr.md"><img src="https://img.shields.io/badge/language-Turkish-0b2545" alt="language: Turkish"></a>
+</p>
 
-Her kitap skill'inde `SKILL.md` (ne zaman, nasıl), `patterns.md` (ürün desenleri), `glossary.md` (terimler) ve çoğunda `cheatsheet.md` var.
+<p align="center">
+  <a href="#install">Install</a> · <a href="#the-skills">The skills</a> · <a href="#ethics">Ethics</a> · <a href="#what-is-left-out">What is left out</a> · <a href="README.tr.md">Türkçe</a>
+</p>
 
-## Bu açık kopyada olmayanlar
 
-- **Bölüm bölüm kitap özetleri** (`chapters/`) telif nedeniyle yok. `SKILL.md` içindeki `ch01` gibi işaretler o özetlere gider; açık kopyada yalnız bölüm adı kalır.
-- **Kitaplardan uzun alıntılar** çıkarıldı, yerlerinde not var.
-- Sutherland skill'i kitabın yalnız giriş bölümüne dayanır; bunu kendi dosyalarında da yazar.
-
-Kitapların kendisi bu depoda değildir; okumak için satın alın.
-
-## Kurulum
+## Install
 
 ```bash
 git clone https://github.com/FlyerFukas/commerce-digital-skills
+mkdir -p ~/.claude/skills
 cp -r commerce-digital-skills/skills/* ~/.claude/skills/
 ```
 
-Claude Code yeniden açılınca skill'ler listede görünür. Giriş noktası `commerce-digital`.
+Open a new Claude Code session and describe the problem, for example: "People reach my pricing page and leave. Use commerce-digital." It picks the book that fits, or several.
 
-## Lisans
+## The skills
 
-Bu depodaki özgün metin kişisel, eğitim ve kâr amacı gütmeyen kullanım için ücretsizdir (PolyForm Noncommercial 1.0.0). Kitaplardaki fikirler ve terimler yazarlarına aittir.
+| Skill | Book | Ask it about |
+|---|---|---|
+| `commerce-digital` | The guide | Anything. It finds the right book and applies the shared ethics check |
+| `commerce-digital-cialdini` | Robert Cialdini, *Influence* | Trust, social proof, first purchase |
+| `commerce-digital-ariely` | Dan Ariely, *Predictably Irrational* | Pricing, plans, the pull of "free" |
+| `commerce-digital-hooked` | Nir Eyal, *Hooked* | Habits, notifications, coming back |
+| `commerce-digital-kahneman` | Daniel Kahneman, *Thinking, Fast and Slow* | Framing, defaults, reading your own test results |
+| `commerce-digital-sutherland` | Rory Sutherland, *Alchemy* | Problems the logical fixes did not solve |
+
+Each book skill holds product patterns and a glossary. The skill files are in Turkish; Claude can answer in your language.
+
+## Ethics
+
+These ideas can be used to trick people, so the guide sets one line: show a fact that is true, never invent one. It has a list of dark patterns to avoid, such as fake countdowns and hidden cancel buttons, and points to the Turkish and EU rules that cover them. It is not legal advice.
+
+## What is left out
+
+Chapter summaries and long quotes are not here, for copyright reasons. Marks such as `ch01` in the files point to those summaries. The Sutherland skill is based only on the opening part of the book. The ideas belong to their authors, so please buy the books.
+
+## Licence
+
+Source-available. Free for personal use, study and research under [PolyForm Noncommercial 1.0.0](LICENSE). Commercial use needs a licence, see [COMMERCIAL.md](COMMERCIAL.md).
