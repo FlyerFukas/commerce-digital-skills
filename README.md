@@ -1,7 +1,7 @@
 # Commerce Digital skills
 
 <p align="center">
-  <img src=".github/kapak.png" alt="Product questions matched to the behavioural psychology book that answers them" width="100%">
+  <img src=".github/kapak.gif" alt="Five product questions, each matched to the behavioural psychology book that answers it" width="100%">
 </p>
 
 <p align="center"><b>Ask Claude why people do not buy, or do not come back, and get an answer grounded in five behavioural psychology books.</b></p>
