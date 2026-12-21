@@ -1,5 +1,9 @@
 # Commerce Digital: davranış psikolojisi skill'leri
 
+<p align="center">
+  <img src=".github/kapak.gif" alt="Beş ürün sorusu, her birine cevap veren davranış psikolojisi kitabıyla eşleşiyor" width="100%">
+</p>
+
 [English](README.md)
 
 Beş davranış psikolojisi kitabını, dijital ürün kararlarında kullanılan altı Claude skill'ine çeviren kütüphane. Dönüşüm, fiyatlandırma, onboarding, bildirim, iptal akışı ya da elde tutma sorusu geldiğinde Claude'u doğru kitaba yönlendirir, desenleri ve etik sınırları birlikte uygular.
